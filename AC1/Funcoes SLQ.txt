@@ -1,0 +1,9 @@
+DELETE FROM tbl_cursos WHERE nome = 'Biologia';
+DELETE FROM tbl_alunos WHERE ano_ingresso = 2023;
+DELETE FROM tbl_alunos WHERE id = 1;
+
+
+INSERT INTO tbl_cursos (nome) VALUES ('Biologia');
+INSERT INTO tbl_alunos (nome, ano_ingresso, id_curso) VALUES ('João Silva', 2024, 1);
+
+UPDATE tbl_alunos SET nome = 'Carlos Almeida' WHERE id = 1;
